@@ -175,3 +175,4 @@ jobs:
           path: ${{ runner.temp }}/fixture-result/
           retention-days: 3
           if-no-files-found: error
+# Trigger the approved isolated recovery after temporarily enabling Actions.
